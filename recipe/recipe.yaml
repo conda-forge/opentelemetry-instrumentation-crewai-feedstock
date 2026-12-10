@@ -2,8 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-crewai
-  version: "0.63.1"
-  python_min: "3.10"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_crewai-${{ version }}.tar.gz
-  sha256: f8f9f0c6986432212ac679b0f54069ab1d447e4a89c81f9f200d5e5028be232b
+  sha256: 67a9e91c8c8df9890209c5e1b6736aad5649f59372495ce5c2e6164f09298cc0
 
 build:
   number: 0
@@ -27,7 +26,7 @@ requirements:
     - python >=${{ python_min }}
     - opentelemetry-api >=1.38.0,<2.0.0
     - opentelemetry-instrumentation >=0.59b0
-    - opentelemetry-semantic-conventions >=0.59b0
+    - opentelemetry-semantic-conventions >=0.63b1
     - opentelemetry-semantic-conventions-ai >=0.5.1,<0.6.0
 
 tests:
