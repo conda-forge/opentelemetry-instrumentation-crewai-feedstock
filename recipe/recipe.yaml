@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-crewai
-  version: "0.64.1"
+  version: "0.64.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_crewai-${{ version }}.tar.gz
-  sha256: 5e2e8ceb0e369d52927abed363c13acaedda0665475c17a275ff8c900ba7c8b2
+  sha256: 432c88b43651bc3bced8b936470d73c5481539c02704046b83080dadc7a8dba0
 
 build:
   number: 0
